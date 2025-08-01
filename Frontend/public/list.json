@@ -1,0 +1,30 @@
+[
+  {
+    "name": "The Alchemist",
+    "price": 299,
+    "category": "Fiction",
+    "image": "https://example.com/images/alchemist.jpg",
+    "title": "A Fable About Following Your Dream"
+  },
+  {
+    "name": "Atomic Habits",
+    "price": 499,
+    "category": "Self Help",
+    "image": "https://example.com/images/atomic-habits.jpg",
+    "title": "Tiny Changes, Remarkable Results"
+  },
+  {
+    "name": "Clean Code",
+    "price": 799,
+    "category": "Programming",
+    "image": "https://example.com/images/clean-code.jpg",
+    "title": "A Handbook of Agile Software Craftsmanship"
+  },
+  {
+    "name": "You Can Win",
+    "price": 350,
+    "category": "Motivational",
+    "image": "https://example.com/images/you-can-win.jpg",
+    "title": "Winners Don't Do Different Things, They Do Things Differently"
+  }
+]
